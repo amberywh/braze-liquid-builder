@@ -1,0 +1,3 @@
+# Keep your private company Braze schema out of version control
+schema.md
+.DS_Store
