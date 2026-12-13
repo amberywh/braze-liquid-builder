@@ -35,6 +35,7 @@ Generic LLM prompts frequently break in production Braze campaigns because they:
 braze-liquid-builder/
 ├── SKILL.md            # Core agent instructions, Liquid guardrails, QA rules & output template
 ├── schema.example.md   # Configurable Braze attributes, events, banned fields & currency rules
+├── example-output.md   # End-to-end sample: raw copy input -> multi-region Liquid & QA checklist
 ├── README.md           # Overview and quick-start guide
 └── LICENSE             # MIT License
 ```
@@ -57,6 +58,7 @@ Update **Section 7** of [`SKILL.md`](./SKILL.md) with your brand's tone, capital
 > *"Channel: Push. Audience: Trial users expiring in 2 days. Goal: Revenue (convert to paid). Attributes: `user_items`, `service_region`, `expiration_date`. Localization: Yes (US, UK, EU). Copy: Your trial ends in 2 days! Keep protecting [item] with 20% off your yearly plan."*
 
 ### 4. What You Get Back (in ~5 minutes)
+See a full end-to-end sample in [`example-output.md`](./example-output.md). Each run outputs:
 1. Confirmed assumptions (channel, audience, AARRR goal)
 2. Top-level shared Liquid block (`assign` statements, length-safe array loop, currency/region logic)
 3. Annotated `[Title]` and `[Body]` Liquid blocks ready to paste into Braze
